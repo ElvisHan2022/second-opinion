@@ -1,4 +1,4 @@
-# Credence (working name)
+# Second Opinion
 
 An evidence-graded voice wellness coach for GLP-1 and peptide users, built to measure trust: how much a user trusts health advice, how much the evidence warrants, and the threshold at which they act.
 
